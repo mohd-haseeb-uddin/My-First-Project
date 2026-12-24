@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">Click</button>
+    <button id="btn2">Double Click</button>
+    <button id="btn3">Mouse Over</button>
+    <button id="btn4">Mouse Out</button>
+
+    <br><br>
+
+    <input type="text" id="key" placeholder="Press a key">
+    <br><br>
+
+    <input type="text" id="input" placeholder="Enter text">
+    <br><br>
+
+    <form id="form">
+        <input type="text" placeholder="Enter name">
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="result"></p>
+    
+    <script>
+       // 1.click
+        let btn1=document.getElementById("btn");
+        btn.addEventListener("click",function(){
+            alert("hello from js");
+        });
+
+        // 2.dblclick
+        let btn2=document.getElementById("btn2");
+        btn.addEventListener("click",function(){
+            alert("dbl click");
+        });
+
+        // 3.mouseover
+        let btn3=document.getElementById("btn3");
+        btn.addEventListener("mouseover",function(){
+            console.log("mouse over");
+        });
+
+        // 4.mouseout
+        let btn4=document.getElementById("btn4");
+        btn.addEventListener("mouseout",function(){
+            console.log("mouse out");
+        });
+
+        // 5.key down
+        let key=document.getElementById("key");
+        btn.addEventListener("keydown",function(){
+            alert("key down");
+        });
+
+        // 6.key up
+        key.addEventListener("keyup",function(){
+            console.log("key up");
+        });
+        // 7.input
+        let input=document.getElementById("from");
+        input.addEventListener("input",function(){
+            console.log("input event");
+        });
+
+        // 8.submit
+        let from=document.getElementById("from");
+        from.addEventListener("sudmit",function(event){
+            event.preventDefault();
+            console.log("from submitted ");
+        });
+
+        // 9. load
+          window.addEventListener("load",function(){
+            console.log("page loaded");
+        });
+
+    </script>
+</body>
+</html>
